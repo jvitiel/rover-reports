@@ -1,12 +1,12 @@
-# Weekly Health Check — 2026-10-05 10:00:01 UTC
+# Weekly Health Check — 2026-12-07 10:00:01 UTC
 
 ## Verdict
 
 🟡 **4 informational note(s):**
 - ℹ️ DB: table active_sessions is empty
-- ℹ️ DB: table volunteer_declines is empty
-- ℹ️ Backups: ad-hoc files total 6.51GB (threshold: 1GB)
-- ℹ️ Grok video generation resumed: count 401 → 403 — consider tightening media backup cadence
+- ℹ️ DB: table ambient_noise_log is empty
+- ℹ️ DB: table volunteer_social_active is empty
+- ℹ️ Backups: ad-hoc files total 8.43GB (threshold: 1GB)
 
 ---
 
@@ -14,11 +14,11 @@
 
 | Metric | Value |
 |--------|-------|
-| Uptime | up 29 weeks, 13 hours, 12 minutes (since 2026-03-15 20:47:16) |
-| Memory | 973MB / 3915MB used (2942MB available, 24%) |
-| Swap | 82MB / 511MB (16%) |
-| Disk | 36G / 79G (48%, 39G free) |
-| Load avg | 0.01 0.02 0.00 (2 CPUs) |
+| Uptime | up 7 weeks, 6 days, 12 hours, 13 minutes (since 2026-10-12 21:46:48) |
+| Memory | 990MB / 3915MB used (2925MB available, 25%) |
+| Swap | 130MB / 511MB (25%) |
+| Disk | 44G / 79G (59%, 31G free) |
+| Load avg | 0.00 0.00 0.00 (2 CPUs) |
 
 ## Network
 
@@ -27,7 +27,7 @@
 | Unexpected public ports | none |
 | SSH password auth | no |
 | UFW firewall | Status: active |
-| TLS cert expires | 56 days (Dec  1 09:48:56 2026 GMT) |
+| TLS cert expires | 53 days (Jan 30 08:58:29 2027 GMT) |
 | HSTS header present | yes |
 | Pending security updates | 0 |
 
@@ -44,11 +44,11 @@
 
 ```
 USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
-rover    2193921  0.4  8.8 44149680 352904 ?     Ssl  Oct04   8:41 openclaw
-shelter  2023818  0.2  4.8 22690000 194844 ?     Ssl  Sep24  43:21 /usr/bin/node dist/server.js
-root     2157836  0.0  3.0 218676 123724 ?       S<s  Oct01   0:53 /usr/lib/systemd/systemd-journald
-caddy        725  0.0  0.9 1278808 37564 ?       Ssl  Mar15 129:03 /usr/bin/caddy run --environ --config /etc/caddy/Caddyfile
-root     2213259  0.0  0.5 372604 20864 ?        Ssl  09:57   0:00 /usr/libexec/packagekitd
+rover    1637561  0.5  8.6 44155324 346764 ?     Ssl  Dec06   9:53 openclaw
+shelter  1297825  0.3  4.4 22461876 179588 ?     Ssl  Nov19  98:32 /usr/bin/node dist/server.js
+shelter  1294849  0.0  3.1 22420784 126112 ?     Sl   Nov19  14:37 node /home/shelter/shelter-pilot/server/dist/server.js
+root     1606778  0.0  0.7  91388 31652 ?        S<s  Dec03   0:54 /usr/lib/systemd/systemd-journald
+caddy        794  0.0  0.7 1340768 31204 ?       Ssl  Oct12  47:42 /usr/bin/caddy run --environ --config /etc/caddy/Caddyfile
 ```
 
 ## HTTP Health Probes
@@ -60,73 +60,76 @@ root     2213259  0.0  0.5 372604 20864 ?        Ssl  09:57   0:00 /usr/libexec/
 | Staff PWA | 200 |
 | Matcher | 200 |
 
-## Database (33 tables)
+## Database (36 tables)
 
 | Table | Rows |
 |-------|------|
 | active_sessions | 0 |
-| activity_archive | 25596 |
-| adoptable_status_snapshot | 519 |
+| activity_archive | 37124 |
+| adoptable_status_snapshot | 378 |
 | adopter_preferences | 52 |
-| adoption_applications | 222 |
-| animal_bio_drafts | 28 |
-| animal_bios | 616 |
-| animal_bios_history | 1179 |
-| animal_media | 3598 |
-| animal_metadata | 1454 |
-| behavior_notes | 157 |
-| daily_activities | 1068 |
-| daily_feeding | 445 |
-| dashboard_events | 28 |
+| adoption_applications | 358 |
+| ambient_noise_log | 0 |
+| animal_bio_drafts | 48 |
+| animal_bios | 854 |
+| animal_bios_history | 1464 |
+| animal_media | 4269 |
+| animal_metadata | 1724 |
+| behavior_notes | 172 |
+| daily_activities | 1395 |
+| daily_feeding | 371 |
+| dashboard_events | 32 |
 | dashboard_stories | 12 |
-| featured_rotation_queue | 215 |
+| featured_rotation_queue | 272 |
 | featured_rotation_state | 1 |
 | featured_slots | 6 |
-| feeding_archive | 34414 |
-| feeding_audit | 24957 |
+| feeding_archive | 46877 |
+| feeding_audit | 35921 |
 | followup_eval_audit | 3 |
 | intake_alert_recipients | 3 |
-| matcher_audit | 2343 |
+| matcher_audit | 3312 |
 | overnight_intakes | 13 |
-| profile_quality_scores | 156 |
-| searcher_daily_metrics | 162 |
+| profile_quality_scores | 171 |
+| searcher_daily_metrics | 225 |
 | sm_push_audit | 36 |
 | staff_notifications | 7 |
 | volunteer_commitments | 11 |
-| volunteer_declines | 0 |
-| volunteer_timeclock | 1004 |
-| volunteers | 552 |
-| wellbeing_alerts | 143212 |
-| **DB file size** | **77.4MB** |
+| volunteer_declines | 1 |
+| volunteer_social_active | 0 |
+| volunteer_social_log | 5 |
+| volunteer_timeclock | 1656 |
+| volunteers | 640 |
+| wellbeing_alerts | 195308 |
+| **DB file size** | **106.0MB** |
 
 ## Scheduler Freshness
 
 | Scheduler | Latest | Stale | Weight |
 |-----------|--------|-------|--------|
-| Feeding archive (midnight ET) | 2026-10-03 | 2d | CRITICAL |
-| Activity auto-close (23:55 ET) | 2026-10-04 | 1d | CRITICAL |
-| SM photo sync (2am ET) | 2026-10-05 06:00:03 | 3h | CRITICAL |
-| Adoptable check (9am ET) | 2026-10-04T13:00:00.026Z | 21h | CRITICAL |
-| Generic bio (9:30am ET) | 2026-10-04T12:30:00.082Z | 0d | INFORMATIONAL |
-| Searcher snapshot (00:10 ET) | 2026-10-04 | 1d | INFORMATIONAL |
+| Feeding archive (midnight ET) | 2026-12-05 | 2d | CRITICAL |
+| Activity auto-close (23:55 ET) | 2026-12-06 | 1d | CRITICAL |
+| SM photo sync (2am ET) | 2026-12-07 07:00:02 | 2h | CRITICAL |
+| Adoptable check (9am ET) | 2026-12-06T14:00:00.914Z | 20h | CRITICAL |
+| Generic bio (9:30am ET) | 2026-12-06T13:30:00.168Z | 0d | INFORMATIONAL |
+| Searcher snapshot (00:10 ET) | 2026-12-06 | 1d | INFORMATIONAL |
 
 ## Backups
 
 | Tier | Count | Most Recent |
 |------|-------|-------------|
-| weekly-*.tar.gz | 15 | weekly-20261005.tar.gz |
-| data-*.tar.gz | 15 | data-20261005-031501.tar.gz |
-| shelter-*.db | 15 | shelter-2026-10-05.db |
-| media-*.tar.gz | 5 | media-20261004.tar.gz (1d ago) |
-| Ad-hoc (non-tiered) | 13 | 6671.6MB total |
+| weekly-*.tar.gz | 15 | weekly-20261207.tar.gz |
+| data-*.tar.gz | 15 | data-20261207-031501.tar.gz |
+| shelter-*.db | 16 | shelter-2026-12-07.db |
+| media-*.tar.gz | 5 | media-20261206.tar.gz (1d ago) |
+| Ad-hoc (non-tiered) | 13 | 8635.4MB total |
 
 ## Grok Resumption
 
 | Check | Value |
 |-------|-------|
-| grok_imagine video count | 403 |
-| Prior count (state file) | 401 |
-| Resumption detected | yes (+2) |
+| grok_imagine video count | 492 |
+| Prior count (state file) | 492 |
+| Resumption detected | no |
 
 ## Security
 
