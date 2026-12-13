@@ -1,4 +1,4 @@
-# Weekly Health Check — 2026-12-07 10:00:01 UTC
+# Weekly Health Check — 2026-12-13 21:39:30 UTC
 
 ## Verdict
 
@@ -6,7 +6,7 @@
 - ℹ️ DB: table active_sessions is empty
 - ℹ️ DB: table ambient_noise_log is empty
 - ℹ️ DB: table volunteer_social_active is empty
-- ℹ️ Backups: ad-hoc files total 8.43GB (threshold: 1GB)
+- ℹ️ Grok video generation resumed: count 492 → 493 — consider tightening media backup cadence
 
 ---
 
@@ -14,11 +14,11 @@
 
 | Metric | Value |
 |--------|-------|
-| Uptime | up 7 weeks, 6 days, 12 hours, 13 minutes (since 2026-10-12 21:46:48) |
-| Memory | 990MB / 3915MB used (2925MB available, 25%) |
-| Swap | 130MB / 511MB (25%) |
-| Disk | 44G / 79G (59%, 31G free) |
-| Load avg | 0.00 0.00 0.00 (2 CPUs) |
+| Uptime | up 8 weeks, 5 days, 23 hours, 52 minutes (since 2026-10-12 21:46:48) |
+| Memory | 1350MB / 3915MB used (2565MB available, 34%) |
+| Swap | 253MB / 511MB (49%) |
+| Disk | 44G / 79G (60%, 31G free) |
+| Load avg | 0.00 0.03 0.02 (2 CPUs) |
 
 ## Network
 
@@ -27,7 +27,7 @@
 | Unexpected public ports | none |
 | SSH password auth | no |
 | UFW firewall | Status: active |
-| TLS cert expires | 53 days (Jan 30 08:58:29 2027 GMT) |
+| TLS cert expires | 47 days (Jan 30 08:58:29 2027 GMT) |
 | HSTS header present | yes |
 | Pending security updates | 0 |
 
@@ -44,11 +44,11 @@
 
 ```
 USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
-rover    1637561  0.5  8.6 44155324 346764 ?     Ssl  Dec06   9:53 openclaw
-shelter  1297825  0.3  4.4 22461876 179588 ?     Ssl  Nov19  98:32 /usr/bin/node dist/server.js
-shelter  1294849  0.0  3.1 22420784 126112 ?     Sl   Nov19  14:37 node /home/shelter/shelter-pilot/server/dist/server.js
-root     1606778  0.0  0.7  91388 31652 ?        S<s  Dec03   0:54 /usr/lib/systemd/systemd-journald
-caddy        794  0.0  0.7 1340768 31204 ?       Ssl  Oct12  47:42 /usr/bin/caddy run --environ --config /etc/caddy/Caddyfile
+rover    1815889  0.6  9.2 44226488 371708 ?     Ssl  06:18   6:22 openclaw
+shelter  1850125  0.4  4.5 22396944 182432 ?     Ssl  18:05   1:00 /usr/bin/node dist/server.js
+shelter  1820776  0.6  4.4 39593808 180340 ?     Sl   14:04   3:04 /home/shelter/.claude/remote/ccd-cli/2.1.345-0cb6427fc088 --output-format stream-json --verbose --input-format stream-json --effort=medium --model=claude-opus-5-5 --permission-prompt-tool=stdio --allowedTools=mcp__computer-use,mcp__ccd_session__spawn_task,mcp__ccd_session__dismiss_task,mcp__ccd_session__mark_chapter,mcp__ccd_session_mgmt__list_sessions,mcp__ccd_session_mgmt__get_session,mcp__ccd_session_mgmt__get_usage,mcp__ccd_host__get_storage_usage,mcp__ccd_session_mgmt__set_session_title,mcp__ccd_session_mgmt__send_message,mcp__ccd_session_mgmt__detach_session,mcp__ccd_sidebar__list_groups,mcp__ccd_sidebar__create_group,mcp__ccd_sidebar__set_view,mcp__ccd_sidebar__list_sections,mcp__ccd_sidebar__create_section,mcp__ccd_turn__wrap_up,mcp__ccd_turn__update_plan,mcp__ccd_session_mgmt__search_session_transcripts,mcp__ccd_session_mgmt__list_events,mcp__ccd_session_mgmt__export_transcript,mcp__ccd_session__read_widget_context,mcp__ccd_session__read_app_message,mcp__ccd_session__list_start_targets,mcp__ccd_view__show_pane,mcp__ccd_view__close_pane,mcp__ccd_view__get_layout,mcp__ccd_view__set_transcript_view,mcp__ccd_settings__get_settings,mcp__ccd_pr__get_status,mcp__ccd_window__open_session_in,mcp__ccd_window__close_split,mcp__ccd_window__set_sidebar_collapsed,mcp__ccd_window__get_window_layout --disallowedTools=SubscribePR,Edit(~/.claude/remote/**),Edit(~/.claude/remote/ccd-cli/**),Edit(~/.claude/remote/srv/**),Edit(~/.claude/remote/run/**),Edit(~/.claude/remote/plugins/**) --setting-sources=user,project,local --permission-mode=auto --include-partial-messages --plugin-dir=/home/shelter/.claude/remote/plugins/859401af/87aa745dcc5b44ab --session-id=28941d1c-052d-4fb7-8ff6-b66a0668e283 --thinking-display omitted --replay-user-messages --settings {"fastMode":false,"deniedMcpServers":[{"serverName":"Claude Browser"},{"serverName":"Claude Code Android Emulator"},{"serverName":"Claude Code iOS Simulator"},{"serverName":"Claude Preview"},{"serverName":"Claude_Browser"},{"serverName":"Claude_Code_Android_Emulator"},{"serverName":"Claude_Code_iOS_Simulator"},{"serverName":"Claude_Preview"},{"serverName":"Claude_for_Chrome"},{"serverName":"Framebuffer"},{"serverName":"Window Halo"},{"serverName":"Window_Halo"},{"serverName":"ccd_connectors"},{"serverName":"ccd_directory"},{"serverName":"ccd_host"},{"serverName":"ccd_pr"},{"serverName":"ccd_session"},{"serverName":"ccd_session_mgmt"},{"serverName":"ccd_settings"},{"serverName":"ccd_sidebar"},{"serverName":"ccd_turn"},{"serverName":"ccd_view"},{"serverName":"ccd_window"},{"serverName":"claude-in-chrome"},{"serverName":"claude_browser"},{"serverName":"claude_code_android_emulator"},{"serverName":"claude_code_ios_simulator"},{"serverName":"claude_for_chrome"},{"serverName":"claude_in_chrome"},{"serverName":"claude_preview"},{"serverName":"computer-use"},{"serverName":"computer_use"},{"serverName":"cowork"},{"serverName":"cowork-onboarding"},{"serverName":"cowork_onboarding"},{"serverName":"dev-debug"},{"serverName":"dev_debug"},{"serverName":"dispatch"},{"serverName":"framebuffer"},{"serverName":"mcp-registry"},{"serverName":"mcp_registry"},{"serverName":"plugins"},{"serverName":"remote-devices"},{"serverName":"remote_devices"},{"serverName":"scheduled-tasks"},{"serverName":"scheduled_tasks"},{"serverName":"session_info"},{"serverName":"skills"},{"serverName":"window_halo"}],"sandbox":{"filesystem":{"denyWrite":["~/.claude/remote","~/.claude/remote/ccd-cli","~/.claude/remote/srv","~/.claude/remote/run","~/.claude/remote/plugins"],"denyRead":["~/.claude/remote/run"]}}} --await-initialize
+shelter  1860997  0.0  3.0 11668864 120844 ?     Sl   19:49   0:01 node /home/shelter/shelter-pilot/server/dist/server.js
+shelter  1690460  0.1  2.4 5756040 98900 ?       Sl   Dec09   6:58 /home/shelter/.claude/remote/ccd-cli/2.1.335-4bf1cf401f44 --output-format stream-json --verbose --input-format stream-json --effort=medium --model=claude-opus-5-5 --permission-prompt-tool=stdio --resume=1dc8bb3f-f0ad-4bf1-96fe-5457824ebcc5 --allowedTools=mcp__computer-use,mcp__ccd_session__spawn_task,mcp__ccd_session__dismiss_task,mcp__ccd_session__mark_chapter,mcp__ccd_session_mgmt__list_sessions,mcp__ccd_session_mgmt__get_session,mcp__ccd_session_mgmt__get_usage,mcp__ccd_host__get_storage_usage,mcp__ccd_session_mgmt__set_session_title,mcp__ccd_session_mgmt__send_message,mcp__ccd_session_mgmt__detach_session,mcp__ccd_sidebar__list_groups,mcp__ccd_sidebar__create_group,mcp__ccd_sidebar__set_view,mcp__ccd_sidebar__list_sections,mcp__ccd_sidebar__create_section,mcp__ccd_turn__wrap_up,mcp__ccd_turn__update_plan,mcp__ccd_session_mgmt__search_session_transcripts,mcp__ccd_session_mgmt__list_events,mcp__ccd_session_mgmt__export_transcript,mcp__ccd_session__read_widget_context,mcp__ccd_session__list_start_targets,mcp__ccd_view__show_pane,mcp__ccd_view__close_pane,mcp__ccd_view__get_layout,mcp__ccd_view__set_transcript_view,mcp__ccd_settings__get_settings,mcp__ccd_pr__get_status,mcp__ccd_window__open_session_in,mcp__ccd_window__close_split,mcp__ccd_window__set_sidebar_collapsed,mcp__ccd_window__get_window_layout --disallowedTools=SubscribePR,Edit(~/.claude/remote/**),Edit(~/.claude/remote/ccd-cli/**),Edit(~/.claude/remote/srv/**),Edit(~/.claude/remote/run/**),Edit(~/.claude/remote/plugins/**) --setting-sources=user,project,local --permission-mode=auto --include-partial-messages --plugin-dir=/home/shelter/.claude/remote/plugins/859401af/b5dda7a627cb880e --thinking-display omitted --replay-user-messages --settings {"deniedMcpServers":[{"serverName":"Claude Browser"},{"serverName":"Claude Code Android Emulator"},{"serverName":"Claude Code iOS Simulator"},{"serverName":"Claude Preview"},{"serverName":"Claude_Browser"},{"serverName":"Claude_Code_Android_Emulator"},{"serverName":"Claude_Code_iOS_Simulator"},{"serverName":"Claude_Preview"},{"serverName":"Claude_for_Chrome"},{"serverName":"Framebuffer"},{"serverName":"Window Halo"},{"serverName":"Window_Halo"},{"serverName":"ccd_connectors"},{"serverName":"ccd_directory"},{"serverName":"ccd_host"},{"serverName":"ccd_pr"},{"serverName":"ccd_session"},{"serverName":"ccd_session_mgmt"},{"serverName":"ccd_settings"},{"serverName":"ccd_sidebar"},{"serverName":"ccd_turn"},{"serverName":"ccd_view"},{"serverName":"ccd_window"},{"serverName":"claude-in-chrome"},{"serverName":"claude_browser"},{"serverName":"claude_code_android_emulator"},{"serverName":"claude_code_ios_simulator"},{"serverName":"claude_for_chrome"},{"serverName":"claude_in_chrome"},{"serverName":"claude_preview"},{"serverName":"computer-use"},{"serverName":"computer_use"},{"serverName":"cowork"},{"serverName":"cowork-onboarding"},{"serverName":"cowork_onboarding"},{"serverName":"dev-debug"},{"serverName":"dev_debug"},{"serverName":"dispatch"},{"serverName":"framebuffer"},{"serverName":"mcp-registry"},{"serverName":"mcp_registry"},{"serverName":"plugins"},{"serverName":"remote-devices"},{"serverName":"remote_devices"},{"serverName":"scheduled-tasks"},{"serverName":"scheduled_tasks"},{"serverName":"session_info"},{"serverName":"skills"},{"serverName":"window_halo"}],"sandbox":{"filesystem":{"denyWrite":["~/.claude/remote","~/.claude/remote/ccd-cli","~/.claude/remote/srv","~/.claude/remote/run","~/.claude/remote/plugins"],"denyRead":["~/.claude/remote/run"]}}} --await-initialize
 ```
 
 ## HTTP Health Probes
@@ -65,71 +65,71 @@ caddy        794  0.0  0.7 1340768 31204 ?       Ssl  Oct12  47:42 /usr/bin/cadd
 | Table | Rows |
 |-------|------|
 | active_sessions | 0 |
-| activity_archive | 37124 |
-| adoptable_status_snapshot | 378 |
+| activity_archive | 38305 |
+| adoptable_status_snapshot | 348 |
 | adopter_preferences | 52 |
-| adoption_applications | 358 |
+| adoption_applications | 372 |
 | ambient_noise_log | 0 |
-| animal_bio_drafts | 48 |
-| animal_bios | 854 |
-| animal_bios_history | 1464 |
-| animal_media | 4269 |
-| animal_metadata | 1724 |
-| behavior_notes | 172 |
-| daily_activities | 1395 |
-| daily_feeding | 371 |
+| animal_bio_drafts | 66 |
+| animal_bios | 872 |
+| animal_bios_history | 1483 |
+| animal_media | 4339 |
+| animal_metadata | 1767 |
+| behavior_notes | 189 |
+| daily_activities | 1516 |
+| daily_feeding | 341 |
 | dashboard_events | 32 |
 | dashboard_stories | 12 |
-| featured_rotation_queue | 272 |
+| featured_rotation_queue | 278 |
 | featured_rotation_state | 1 |
 | featured_slots | 6 |
-| feeding_archive | 46877 |
-| feeding_audit | 35921 |
+| feeding_archive | 47918 |
+| feeding_audit | 37186 |
 | followup_eval_audit | 3 |
 | intake_alert_recipients | 3 |
-| matcher_audit | 3312 |
+| matcher_audit | 3419 |
 | overnight_intakes | 13 |
-| profile_quality_scores | 171 |
-| searcher_daily_metrics | 225 |
+| profile_quality_scores | 188 |
+| searcher_daily_metrics | 231 |
 | sm_push_audit | 36 |
 | staff_notifications | 7 |
-| volunteer_commitments | 11 |
-| volunteer_declines | 1 |
+| volunteer_commitments | 7 |
+| volunteer_declines | 10 |
 | volunteer_social_active | 0 |
 | volunteer_social_log | 5 |
-| volunteer_timeclock | 1656 |
-| volunteers | 640 |
-| wellbeing_alerts | 195308 |
-| **DB file size** | **106.0MB** |
+| volunteer_timeclock | 1736 |
+| volunteers | 649 |
+| wellbeing_alerts | 199305 |
+| **DB file size** | **108.7MB** |
 
 ## Scheduler Freshness
 
 | Scheduler | Latest | Stale | Weight |
 |-----------|--------|-------|--------|
-| Feeding archive (midnight ET) | 2026-12-05 | 2d | CRITICAL |
-| Activity auto-close (23:55 ET) | 2026-12-06 | 1d | CRITICAL |
-| SM photo sync (2am ET) | 2026-12-07 07:00:02 | 2h | CRITICAL |
-| Adoptable check (9am ET) | 2026-12-06T14:00:00.914Z | 20h | CRITICAL |
-| Generic bio (9:30am ET) | 2026-12-06T13:30:00.168Z | 0d | INFORMATIONAL |
-| Searcher snapshot (00:10 ET) | 2026-12-06 | 1d | INFORMATIONAL |
+| Feeding archive (midnight ET) | 2026-12-11 | 2d | CRITICAL |
+| Activity auto-close (23:55 ET) | 2026-12-13 | 0d | CRITICAL |
+| SM photo sync (2am ET) | 2026-12-13 07:00:03 | 14h | CRITICAL |
+| Adoptable check (9am ET) | 2026-12-13T14:00:00.687Z | 7h | CRITICAL |
+| Generic bio (9:30am ET) | 2026-12-13T13:30:00.707Z | 0d | INFORMATIONAL |
+| Searcher snapshot (00:10 ET) | 2026-12-12 | 1d | INFORMATIONAL |
 
 ## Backups
 
 | Tier | Count | Most Recent |
 |------|-------|-------------|
-| weekly-*.tar.gz | 15 | weekly-20261207.tar.gz |
-| data-*.tar.gz | 15 | data-20261207-031501.tar.gz |
-| shelter-*.db | 16 | shelter-2026-12-07.db |
-| media-*.tar.gz | 5 | media-20261206.tar.gz (1d ago) |
-| Ad-hoc (non-tiered) | 13 | 8635.4MB total |
+| weekly-*.tar.gz | 16 | weekly-20261213.tar.gz |
+| data-*.tar.gz | 16 | data-20261213-031501.tar.gz |
+| shelter-*.db | 16 | shelter-2026-12-13.db |
+| media-*.tar.gz | 5 | media-20261213.tar.gz (0d ago) |
+| Ad-hoc (non-tiered) | 14 | 63.7MB total |
 
 ## Grok Resumption
 
 | Check | Value |
 |-------|-------|
-| grok_imagine video count | 492 |
+| grok_imagine video count | 493 |
 | Prior count (state file) | 492 |
-| Resumption detected | no |
+| Resumption detected | yes (+1) |
 
 ## Security
 
